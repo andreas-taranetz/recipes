@@ -15,7 +15,7 @@ ingredients:
 
 steps:
   - Banane in der Rührschüssel fein zerdrücken
-  - Eier, Milch, Salz und Gewürze gründlich verquirlen
+  - Mit Eiern, Milch, Salz und Gewürzen gründlich verquirlen
   - Mehl und Backpulver vermischen und unterrühren
   - Etwas Öl in den Teig rühren
   - 5 Minuten rasten lassen
