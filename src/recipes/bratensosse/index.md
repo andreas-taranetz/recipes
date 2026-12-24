@@ -13,7 +13,7 @@ ingredients:
   - 1 Prise Pfeffer
   - 1 Prise Zucker
   - 2 EL	Mehl
-  - 2 EL	Topfomatenmark
+  - 2 EL	Tomatenmark
   - 50 ml	Rotwein / oder Saft
   - 750 ml	Gemüsesuppe
   - 1 TL	Senf (oder Mayonaise)
