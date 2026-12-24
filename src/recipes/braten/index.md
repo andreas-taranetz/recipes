@@ -26,8 +26,8 @@ steps:
   - Linsen und Bohnen abspülen und am besten über Nacht einweichen
   - Linsen und Bohnen weich kochen. Währenddessen Zwiebel und Knoblauch fein schneiden und glasig anbraten
   - Haferflocken und Leinsamen zu feinem Mehl mahlen (Pürierstab), Walnüsse, Sonnenblumenkerne, Linsen, Bohnen sowie Zwiebel und Knoblauch hinzugeben und grob zerkleinern (etwas stückig lassen)
+  - Die Karotten, Champignons und Gewürze hinzugeben und in einer großen Schüssel gut durchmischen
   - Sollte die Mischung zu trocken oder zu feucht sein, etwas Wasser oder Haferflocken untermengen
-  - Gewürze hinzugeben und in einer großen Schüssel gut durchmischen
   - Eine 25cm Kastenform einfetten und die Linsenbraten-Mischung hineingeben und glattstreichen
   - Bei 180°C 30 Minuten backen
 ---
