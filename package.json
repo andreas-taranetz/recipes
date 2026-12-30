@@ -12,8 +12,8 @@
 		"prepare": "husky"
 	},
 	"dependencies": {
-		"astro": "6.1.4",
-		"sharp": "^0.34.5"
+		"astro": "^7.5.5",
+		"sharp": "^0.35.6"
 	},
 	"packageManager": "pnpm@10.26.0",
 	"devDependencies": {
