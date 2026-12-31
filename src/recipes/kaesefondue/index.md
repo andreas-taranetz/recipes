@@ -28,4 +28,4 @@ Ist die Konsistenz zu flüssig, sollte noch etwas angerührte Speisestärke dazu
 
 Erscheint das Fondue zu dickflüssig, sollte es mit etwas Apfelsaft verdünnt werden.
 
-Neben Brotwürfeln eignen sich auch [Linsenbällchen](/recipes/linsenbaellchen) hervoragend für das Käsefondue.
+Neben Brotwürfeln eignen sich auch [Linsenkugeln](/recipes/linsenkugeln) hervoragend für das Käsefondue.

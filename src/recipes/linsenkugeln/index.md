@@ -1,7 +1,7 @@
 ---
-title: Linsenbällchen
-image: ./linsenbaellchen.jpg
-imageAlt: Ein Teller voll mit Linsenbällchen. In einem davon steckt ein Fonduespieß
+title: Linsenkugeln
+image: ./linsenkugeln.jpg
+imageAlt: Ein Teller voll mit Linsenkugeln. In einem davon steckt ein Fonduespieß
 
 ingredients:
   - 150 g getrocknete Linsen
